@@ -1,0 +1,128 @@
+{
+  "$schema": "https://github.com/mizcausevic-dev/evidence-bundle-spec/blob/main/schema/bundle.schema.json",
+  "bundle_id": "parkway-marketplace-ftc-readiness-2026q4",
+  "bundle_kind": "ftc-algorithmic-pricing-readiness",
+  "entity": {
+    "name": "Parkway Marketplace, Inc.",
+    "type": "online-marketplace",
+    "scope": "US + EU operations, 2026 Q4"
+  },
+  "assembled_at": "2026-10-31T17:00:00Z",
+  "assembled_by": "head-of-trust@parkway.example",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "section_id": "01-ai-system-inventory",
+      "title": "AI system inventory",
+      "artifact_present": true,
+      "owner": "VP Engineering",
+      "last_reviewed": "2026-10-15",
+      "storage_location": "https://parkway.example/.well-known/ai-system-inventory.json",
+      "notes": "Lists 4 production AI tools: VendorR PriceRunner (pricing), VendorR Recommender, Parkway internal fraud-score-1.x, Parkway internal biometric-loyalty-matcher-1.x."
+    },
+    {
+      "section_id": "02-pricing-disclosure-artifacts",
+      "title": "Personalized pricing disclosure artifacts",
+      "artifact_present": true,
+      "owner": "Head of UX",
+      "last_reviewed": "2026-10-20",
+      "storage_location": "https://parkway.example/disclosures/personalized-pricing-modal-2026q4.html",
+      "content_hash": "b4c3d2e1f5a60718293a4b5c6d7e8f90b1c2d3e4f5a60718293a4b5c6d7e8f90",
+      "notes": "Disclosure shown on every personalized-pricing-quote-produced event per EU Omnibus 2019/2161 Art 6a + FTC Section 5 transparency framing."
+    },
+    {
+      "section_id": "03-bias-audit-reports",
+      "title": "Annual algorithmic bias audit reports",
+      "artifact_present": true,
+      "owner": "Head of ML Ethics",
+      "last_reviewed": "2026-09-30",
+      "storage_location": "internal://compliance/bias-audits/2026-annual-pricing.pdf",
+      "notes": "Q3 2026 audit covered pricing + recommendation + loyalty. No statistically significant disparate impact found across ZIP-proxied income tertiles. Q4 audit in progress."
+    },
+    {
+      "section_id": "04-vendor-due-diligence",
+      "title": "Vendor AI due-diligence dossiers",
+      "artifact_present": true,
+      "owner": "Procurement + Security",
+      "last_reviewed": "2026-10-01",
+      "storage_location": "internal://procurement/ai-vendor-dossiers/",
+      "notes": "Dossier on VendorR (PriceRunner + Recommender) — SOC 2 Type II, no-train clause signed, annual recertification."
+    },
+    {
+      "section_id": "05-adm-opt-out-evidence",
+      "title": "Automated decisionmaking opt-out evidence",
+      "artifact_present": true,
+      "owner": "Head of Privacy",
+      "last_reviewed": "2026-10-22",
+      "storage_location": "internal://privacy/adm-opt-out-telemetry/",
+      "notes": "Opt-out offered in checkout flow + account-settings. Telemetry shows 3.2% opt-out rate, 99.97% downstream honor rate."
+    },
+    {
+      "section_id": "06-right-to-explanation-logs",
+      "title": "Right-to-explanation logs",
+      "artifact_present": true,
+      "owner": "Head of Privacy",
+      "last_reviewed": "2026-10-22",
+      "storage_location": "internal://privacy/right-to-explanation-2026q4/",
+      "notes": "12 requests processed in Q4 2026. SLA: 30 days. All fulfilled within 14 days."
+    },
+    {
+      "section_id": "07-consumer-notice-exemplars",
+      "title": "Consumer notice exemplars",
+      "artifact_present": true,
+      "owner": "Legal + Privacy",
+      "last_reviewed": "2026-10-15",
+      "storage_location": "https://parkway.example/privacy-policy/",
+      "notes": "CCPA / CPRA / CPPA ADMT notice updated 2026-10-15 to reflect ADMT pre-use notice requirement effective 2026-01-01."
+    },
+    {
+      "section_id": "08-biometric-consent",
+      "title": "Biometric consent + retention records",
+      "artifact_present": true,
+      "owner": "Head of IT + Privacy",
+      "last_reviewed": "2026-10-22",
+      "storage_location": "internal://privacy/biometric-consent-registry/",
+      "notes": "In-store biometric-loyalty kiosks in 12 stores, all in IL. Written consent + 365-day retention envelope per BIPA §15(b)+(c). No BIPA-stacking risk after SB 2979."
+    },
+    {
+      "section_id": "09-dark-patterns-review",
+      "title": "Dark patterns review",
+      "artifact_present": true,
+      "owner": "Head of UX + Legal",
+      "last_reviewed": "2026-09-01",
+      "storage_location": "internal://ux/dark-patterns-review-2026q3.pdf",
+      "notes": "Annual review confirmed: no pre-checked boxes, no roach-motel cancellation, no fake urgency, no disguised ads, no confirm-shaming. FTC click-to-cancel rule compliance verified."
+    },
+    {
+      "section_id": "10-incident-response-log",
+      "title": "Incident response log",
+      "artifact_present": true,
+      "owner": "Head of Trust",
+      "last_reviewed": "2026-10-31",
+      "storage_location": "internal://trust/incident-log-2026/",
+      "notes": "1 pricing-discrimination complaint received via state AG channel in Q3. Investigated + resolved within 30 days. No federal enforcement. Documented per AI Incident Card schema."
+    },
+    {
+      "section_id": "11-training-data-provenance",
+      "title": "Training data provenance",
+      "artifact_present": true,
+      "owner": "Head of ML",
+      "last_reviewed": "2026-08-15",
+      "storage_location": "internal://ml/training-data-provenance.json",
+      "notes": "Internal models trained only on Parkway first-party data + opted-in shopper data. No data broker imports. No scraped content. No minor-targeting (data on under-18s tokenized + excluded from training pipelines)."
+    },
+    {
+      "section_id": "12-external-audit-results",
+      "title": "External audit results",
+      "artifact_present": false,
+      "owner": "Head of Trust",
+      "last_reviewed": "2026-10-31",
+      "storage_location": null,
+      "notes": "SOC 2 Type II in progress (target 2027 Q2). No EU AI Act conformity assessment required since Parkway's retail AI is not classified as 'high-risk' under Annex III. Will reassess if regulatory classification changes."
+    }
+  ],
+  "verdict": {
+    "completeness_score": "11/12 artifacts present (only external audit missing, with documented rationale)",
+    "next_review_due": "2027-01-31"
+  }
+}
